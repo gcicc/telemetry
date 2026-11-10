@@ -1,0 +1,2666 @@
+{
+ "data": {
+  "AAPL": {
+   "analyst": {
+    "count": 29,
+    "down": 1,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-04",
+     "firm": "Bernstein",
+     "target": 380.0,
+     "to": "Buy"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 7,
+    "target_raises": 10,
+    "up": 1,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 30,
+    "filings_read": 30,
+    "sell_value": 113036968,
+    "sells": 36,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:04+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.92,
+    "status": "ok",
+    "volume_ratio": 0.941
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.022,
+    "days_to_cover": 3.48,
+    "pct_float": 0.0091,
+    "status": "ok"
+   }
+  },
+  "ABBV": {
+   "analyst": {
+    "count": 21,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-02",
+     "firm": "UBS",
+     "target": 295.0,
+     "to": "Neutral"
+    },
+    "net": 1,
+    "status": "ok",
+    "target_lowers": 0,
+    "target_raises": 18,
+    "up": 1,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 16,
+    "filings_read": 16,
+    "sell_value": 8177500,
+    "sells": 1,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:04+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 1.012,
+    "status": "ok",
+    "volume_ratio": 0.546
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.2007,
+    "days_to_cover": 3.22,
+    "pct_float": 0.0098,
+    "status": "ok"
+   }
+  },
+  "AGG": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.416,
+    "status": "ok",
+    "volume_ratio": 2.096
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "AMD": {
+   "analyst": {
+    "count": 30,
+    "down": 0,
+    "latest": {
+     "action": "up",
+     "date": "2026-11-09",
+     "firm": "Oppenheimer",
+     "target": 600.0,
+     "to": "Outperform"
+    },
+    "net": 2,
+    "status": "ok",
+    "target_lowers": 4,
+    "target_raises": 14,
+    "up": 2,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 46,
+    "filings_read": 46,
+    "sell_value": 261993200,
+    "sells": 150,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:04+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.868,
+    "status": "ok",
+    "volume_ratio": 0.534
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.0465,
+    "days_to_cover": 1.74,
+    "pct_float": 0.0233,
+    "status": "ok"
+   }
+  },
+  "AMZN": {
+   "analyst": {
+    "count": 25,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-03",
+     "firm": "Freedom Broker",
+     "target": 330.0,
+     "to": "Buy"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 11,
+    "target_raises": 8,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 28,
+    "filings_read": 28,
+    "sell_value": 385530940,
+    "sells": 58,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:05+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.704,
+    "status": "ok",
+    "volume_ratio": 0.376
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.15,
+    "days_to_cover": 2.6,
+    "pct_float": 0.0095,
+    "status": "ok"
+   }
+  },
+  "AOM": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "reason": "no listed options",
+    "status": "na"
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "AOR": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.357,
+    "status": "ok",
+    "volume_ratio": 0.083
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "ASML": {
+   "analyst": {
+    "count": 1,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-15",
+     "firm": "JP Morgan",
+     "target": 2350.0,
+     "to": "Overweight"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 1,
+    "target_raises": 0,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "reason": "no Form 4 filed in 6 months (foreign issuers file none)",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:05+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 1.026,
+    "status": "ok",
+    "volume_ratio": 1.18
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.1013,
+    "days_to_cover": 0.88,
+    "pct_float": 0.0034,
+    "status": "ok"
+   }
+  },
+  "AVDV": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 1.902,
+    "status": "ok",
+    "volume_ratio": 0.5
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "AVGO": {
+   "analyst": {
+    "count": 20,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-27",
+     "firm": "Rosenblatt",
+     "target": 600.0,
+     "to": "Buy"
+    },
+    "net": 2,
+    "status": "ok",
+    "target_lowers": 4,
+    "target_raises": 7,
+    "up": 2,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 373570,
+    "buys": 1,
+    "filings": 13,
+    "filings_read": 13,
+    "sell_value": 533703163,
+    "sells": 69,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:05+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.725,
+    "status": "ok",
+    "volume_ratio": 0.458
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0325,
+    "days_to_cover": 2.31,
+    "pct_float": 0.0114,
+    "status": "ok"
+   }
+  },
+  "AVUV": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.412,
+    "status": "ok",
+    "volume_ratio": 0.753
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "BND": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.912,
+    "status": "ok",
+    "volume_ratio": 2.716
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "BNDX": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.029,
+    "status": "ok",
+    "volume_ratio": 0.06
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "BTAL": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.016,
+    "status": "ok",
+    "volume_ratio": 0.429
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "CAOS": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "reason": "no listed options",
+    "status": "na"
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "CAT": {
+   "analyst": {
+    "count": 16,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-10",
+     "firm": "Evercore ISI Group",
+     "target": 833.0,
+     "to": "Outperform"
+    },
+    "net": 1,
+    "status": "ok",
+    "target_lowers": 14,
+    "target_raises": 0,
+    "up": 1,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 620390,
+    "buys": 1,
+    "filings": 37,
+    "filings_read": 37,
+    "sell_value": 58547441,
+    "sells": 27,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:05+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.554,
+    "status": "ok",
+    "volume_ratio": 0.564
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.0983,
+    "days_to_cover": 2.92,
+    "pct_float": 0.0184,
+    "status": "ok"
+   }
+  },
+  "COPX": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.077,
+    "status": "ok",
+    "volume_ratio": 0.525
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "DBMF": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.214,
+    "status": "ok",
+    "volume_ratio": 0.376
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "DE": {
+   "analyst": {
+    "count": 14,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-08",
+     "firm": "JP Morgan",
+     "target": 625.0,
+     "to": "Neutral"
+    },
+    "net": 2,
+    "status": "ok",
+    "target_lowers": 3,
+    "target_raises": 10,
+    "up": 2,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 5,
+    "filings_read": 5,
+    "sell_value": 23436012,
+    "sells": 21,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:05+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.966,
+    "status": "ok",
+    "volume_ratio": 1.767
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.07,
+    "days_to_cover": 4.01,
+    "pct_float": 0.0194,
+    "status": "ok"
+   }
+  },
+  "DIA": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 1.047,
+    "status": "ok",
+    "volume_ratio": 0.602
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "EMXC": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.42,
+    "status": "ok",
+    "volume_ratio": 0.288
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "EWJ": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 3.073,
+    "status": "ok",
+    "volume_ratio": 1.943
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "GE": {
+   "analyst": {
+    "count": 8,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-21",
+     "firm": "UBS",
+     "target": 380.0,
+     "to": "Buy"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 7,
+    "target_raises": 1,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 10,
+    "filings_read": 10,
+    "sell_value": 12100487,
+    "sells": 10,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:05+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.295,
+    "status": "ok",
+    "volume_ratio": 1.12
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.2715,
+    "days_to_cover": 2.56,
+    "pct_float": 0.0111,
+    "status": "ok"
+   }
+  },
+  "GLD": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-10",
+     "2026-11-11"
+    ],
+    "oi_ratio": 0.628,
+    "status": "ok",
+    "volume_ratio": 0.621
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "GM": {
+   "analyst": {
+    "count": 12,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-28",
+     "firm": "Tigress Financial",
+     "target": 132.0,
+     "to": "Strong Buy"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 7,
+    "target_raises": 4,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 15,
+    "filings_read": 15,
+    "sell_value": 111444125,
+    "sells": 29,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:05+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.72,
+    "status": "ok",
+    "volume_ratio": 0.739
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0378,
+    "days_to_cover": 2.88,
+    "pct_float": 0.0254,
+    "status": "ok"
+   }
+  },
+  "GOOGL": {
+   "analyst": {
+    "count": 31,
+    "down": 1,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-02",
+     "firm": "Wells Fargo",
+     "target": 365.0,
+     "to": "Overweight"
+    },
+    "net": -1,
+    "status": "ok",
+    "target_lowers": 18,
+    "target_raises": 7,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 90,
+    "filings_read": 90,
+    "sell_value": 4430719,
+    "sells": 39,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:05+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.396,
+    "status": "ok",
+    "volume_ratio": 0.304
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.1025,
+    "days_to_cover": 3.1,
+    "pct_float": 0.0133,
+    "status": "ok"
+   }
+  },
+  "HON": {
+   "analyst": {
+    "count": 12,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-23",
+     "firm": "Citigroup",
+     "target": 271.0,
+     "to": "Buy"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 7,
+    "target_raises": 4,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 53,
+    "filings_read": 53,
+    "sell_value": 6307767,
+    "sells": 9,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:06+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.589,
+    "status": "ok",
+    "volume_ratio": 0.306
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0026,
+    "days_to_cover": 2.68,
+    "pct_float": 0.0235,
+    "status": "ok"
+   }
+  },
+  "IDV": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.719,
+    "status": "ok",
+    "volume_ratio": 0.085
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IEF": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 4.305,
+    "status": "ok",
+    "volume_ratio": 1.632
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IEFA": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.231,
+    "status": "ok",
+    "volume_ratio": 0.201
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IEMG": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.391,
+    "status": "ok",
+    "volume_ratio": 1.006
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IJH": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.065,
+    "status": "ok",
+    "volume_ratio": 0.516
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IVV": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.65,
+    "status": "ok",
+    "volume_ratio": 0.199
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IWD": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.065,
+    "status": "ok",
+    "volume_ratio": 0.218
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IWF": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.355,
+    "status": "ok",
+    "volume_ratio": 1.024
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IWM": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-10",
+     "2026-11-11"
+    ],
+    "oi_ratio": 0.665,
+    "status": "ok",
+    "volume_ratio": 1.804
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "IYR": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 3.118,
+    "status": "ok",
+    "volume_ratio": 11.421
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "JNJ": {
+   "analyst": {
+    "count": 11,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-16",
+     "firm": "Wells Fargo",
+     "target": 287.0,
+     "to": "Overweight"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 4,
+    "target_raises": 6,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 13,
+    "filings_read": 13,
+    "sell_value": 70190923,
+    "sells": 11,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:06+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.649,
+    "status": "ok",
+    "volume_ratio": 0.944
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.2087,
+    "days_to_cover": 2.23,
+    "pct_float": 0.0078,
+    "status": "ok"
+   }
+  },
+  "KMLM": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 1.179,
+    "status": "ok",
+    "volume_ratio": 0.4
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "LLY": {
+   "analyst": {
+    "count": 19,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-09",
+     "firm": "Jefferies",
+     "target": 1700.0,
+     "to": "Buy"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 0,
+    "target_raises": 17,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 40,
+    "filings_read": 40,
+    "sell_value": 25847695,
+    "sells": 5,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:06+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 1.424,
+    "status": "ok",
+    "volume_ratio": 1.957
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.0743,
+    "days_to_cover": 3.0,
+    "pct_float": 0.0078,
+    "status": "ok"
+   }
+  },
+  "META": {
+   "analyst": {
+    "count": 62,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-22",
+     "firm": "UBS",
+     "target": 892.0,
+     "to": "Buy"
+    },
+    "net": 1,
+    "status": "ok",
+    "target_lowers": 5,
+    "target_raises": 40,
+    "up": 1,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 79,
+    "filings_read": 79,
+    "sell_value": 141422665,
+    "sells": 186,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:06+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.665,
+    "status": "ok",
+    "volume_ratio": 0.485
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.083,
+    "days_to_cover": 1.32,
+    "pct_float": 0.0128,
+    "status": "ok"
+   }
+  },
+  "MRK": {
+   "analyst": {
+    "count": 23,
+    "down": 1,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-02",
+     "firm": "Freedom Broker",
+     "target": 140.0,
+     "to": "Hold"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 3,
+    "target_raises": 20,
+    "up": 1,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 26,
+    "filings_read": 26,
+    "sell_value": 29977579,
+    "sells": 17,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:06+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.799,
+    "status": "ok",
+    "volume_ratio": 0.864
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.2209,
+    "days_to_cover": 2.68,
+    "pct_float": 0.0109,
+    "status": "ok"
+   }
+  },
+  "MSFT": {
+   "analyst": {
+    "count": 40,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-29",
+     "firm": "Bernstein",
+     "target": 722.0,
+     "to": "Outperform"
+    },
+    "net": 1,
+    "status": "ok",
+    "target_lowers": 0,
+    "target_raises": 36,
+    "up": 1,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 77,
+    "filings_read": 77,
+    "sell_value": 85913315,
+    "sells": 23,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:07+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.661,
+    "status": "ok",
+    "volume_ratio": 0.71
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.0248,
+    "days_to_cover": 2.94,
+    "pct_float": 0.0088,
+    "status": "ok"
+   }
+  },
+  "MU": {
+   "analyst": {
+    "count": 20,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-22",
+     "firm": "Rosenblatt",
+     "target": 1900.0,
+     "to": "Buy"
+    },
+    "net": 1,
+    "status": "ok",
+    "target_lowers": 2,
+    "target_raises": 6,
+    "up": 1,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 38,
+    "filings_read": 38,
+    "sell_value": 253758097,
+    "sells": 209,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:07+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 1.112,
+    "status": "ok",
+    "volume_ratio": 0.948
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.1846,
+    "days_to_cover": 0.85,
+    "pct_float": 0.02,
+    "status": "ok"
+   }
+  },
+  "NVDA": {
+   "analyst": {
+    "count": 34,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-10",
+     "firm": "Wells Fargo",
+     "target": 300.0,
+     "to": "Overweight"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 2,
+    "target_raises": 15,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 38,
+    "filings_read": 38,
+    "sell_value": 1378179465,
+    "sells": 32,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:07+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.744,
+    "status": "ok",
+    "volume_ratio": 0.962
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0251,
+    "days_to_cover": 2.84,
+    "pct_float": 0.013,
+    "status": "ok"
+   }
+  },
+  "PDBC": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.14,
+    "status": "ok",
+    "volume_ratio": 0.771
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "PFE": {
+   "analyst": {
+    "count": 10,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-07",
+     "firm": "Freedom Broker",
+     "target": 34.0,
+     "to": "Buy"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 0,
+    "target_raises": 10,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 2960110,
+    "buys": 3,
+    "filings": 31,
+    "filings_read": 31,
+    "sell_value": 134661,
+    "sells": 2,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:07+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.945,
+    "status": "ok",
+    "volume_ratio": 0.363
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.112,
+    "days_to_cover": 4.2,
+    "pct_float": 0.0242,
+    "status": "ok"
+   }
+  },
+  "QCOM": {
+   "analyst": {
+    "count": 14,
+    "down": 1,
+    "latest": {
+     "action": "down",
+     "date": "2026-11-09",
+     "firm": "Freedom Broker",
+     "target": 185.0,
+     "to": "Hold"
+    },
+    "net": -1,
+    "status": "ok",
+    "target_lowers": 8,
+    "target_raises": 4,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 39,
+    "filings_read": 39,
+    "sell_value": 8622445,
+    "sells": 79,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:08+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.819,
+    "status": "ok",
+    "volume_ratio": 0.591
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": -0.222,
+    "days_to_cover": 2.29,
+    "pct_float": 0.0312,
+    "status": "ok"
+   }
+  },
+  "QQQ": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-10",
+     "2026-11-11"
+    ],
+    "oi_ratio": 1.173,
+    "status": "ok",
+    "volume_ratio": 1.193
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "QQQM": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 2.39,
+    "status": "ok",
+    "volume_ratio": 1.082
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "RKLB": {
+   "analyst": {
+    "count": 14,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-10",
+     "firm": "Barclays",
+     "target": 82.0,
+     "to": "Overweight"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 7,
+    "target_raises": 0,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 36,
+    "filings_read": 36,
+    "sell_value": 397760931,
+    "sells": 110,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:08+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.845,
+    "status": "ok",
+    "volume_ratio": 0.474
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0417,
+    "days_to_cover": 2.0,
+    "pct_float": 0.0762,
+    "status": "ok"
+   }
+  },
+  "RSP": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 5.08,
+    "status": "ok",
+    "volume_ratio": 37.085
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "RTX": {
+   "analyst": {
+    "count": 7,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-10-21",
+     "firm": "UBS",
+     "target": 212.0,
+     "to": "Neutral"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 4,
+    "target_raises": 2,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 8,
+    "filings_read": 8,
+    "sell_value": 8691979,
+    "sells": 7,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:08+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 1.034,
+    "status": "ok",
+    "volume_ratio": 0.222
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0102,
+    "days_to_cover": 3.3,
+    "pct_float": 0.0102,
+    "status": "ok"
+   }
+  },
+  "SCHB": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.115,
+    "status": "ok",
+    "volume_ratio": 0.381
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "SCHD": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.607,
+    "status": "ok",
+    "volume_ratio": 0.589
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "SCHH": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.581,
+    "status": "ok",
+    "volume_ratio": 0.235
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "SCHP": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.232,
+    "status": "ok",
+    "volume_ratio": 0.92
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "SGOV": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.581,
+    "status": "ok",
+    "volume_ratio": 0.062
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "SMH": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 4.566,
+    "status": "ok",
+    "volume_ratio": 1.621
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "SOXX": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 1.638,
+    "status": "ok",
+    "volume_ratio": 0.824
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "SPCX": {
+   "analyst": {
+    "count": 30,
+    "down": 0,
+    "latest": {
+     "action": "init",
+     "date": "2026-11-05",
+     "firm": "China Renaissance",
+     "target": 194.2,
+     "to": "Buy"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 1,
+    "target_raises": 15,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 3,
+    "filings_read": 3,
+    "sell_value": 53746065,
+    "sells": 6,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:08+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.721,
+    "status": "ok",
+    "volume_ratio": 0.86
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0311,
+    "days_to_cover": 1.79,
+    "pct_float": 0.0244,
+    "status": "ok"
+   }
+  },
+  "SPY": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-10",
+     "2026-11-11"
+    ],
+    "oi_ratio": 1.494,
+    "status": "ok",
+    "volume_ratio": 1.32
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "TIP": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.625,
+    "status": "ok",
+    "volume_ratio": 1.22
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "TLT": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 0.52,
+    "status": "ok",
+    "volume_ratio": 1.648
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "TSLA": {
+   "analyst": {
+    "count": 27,
+    "down": 0,
+    "latest": {
+     "action": "reit",
+     "date": "2026-11-05",
+     "firm": "GLJ Research",
+     "target": 24.86,
+     "to": "Sell"
+    },
+    "net": 3,
+    "status": "ok",
+    "target_lowers": 1,
+    "target_raises": 11,
+    "up": 3,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 0,
+    "buys": 0,
+    "filings": 4,
+    "filings_read": 4,
+    "sell_value": 3336343,
+    "sells": 3,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:08+00:00",
+    "expiries": [
+     "2026-11-11",
+     "2026-11-13"
+    ],
+    "oi_ratio": 1.404,
+    "status": "ok",
+    "volume_ratio": 0.735
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0071,
+    "days_to_cover": 2.04,
+    "pct_float": 0.0213,
+    "status": "ok"
+   }
+  },
+  "TSM": {
+   "analyst": {
+    "count": 6,
+    "down": 0,
+    "latest": {
+     "action": "main",
+     "date": "2026-11-04",
+     "firm": "Bernstein",
+     "target": 600.0,
+     "to": "Outperform"
+    },
+    "net": 0,
+    "status": "ok",
+    "target_lowers": 0,
+    "target_raises": 4,
+    "up": 0,
+    "window_days": 90
+   },
+   "insider": {
+    "buy_value": 2694200,
+    "buys": 218,
+    "filings": 224,
+    "filings_read": 224,
+    "sell_value": 13969761,
+    "sells": 2,
+    "status": "ok",
+    "unpriced": 0,
+    "window_days": 182
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.978,
+    "status": "ok",
+    "volume_ratio": 0.498
+   },
+   "short": {
+    "as_of": "2026-10-15",
+    "change_vs_prior_month": 0.0547,
+    "days_to_cover": 2.79,
+    "pct_float": 0.0061,
+    "status": "ok"
+   }
+  },
+  "USMV": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.935,
+    "status": "ok",
+    "volume_ratio": 0.454
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VB": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.599,
+    "status": "ok",
+    "volume_ratio": 0.391
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VBR": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.135,
+    "status": "ok",
+    "volume_ratio": 0.16
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VEA": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.312,
+    "status": "ok",
+    "volume_ratio": 0.94
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VGT": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.821,
+    "status": "ok",
+    "volume_ratio": 0.34
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VIG": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.507,
+    "status": "ok",
+    "volume_ratio": 2.175
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VNQ": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.945,
+    "status": "ok",
+    "volume_ratio": 0.581
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VO": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.346,
+    "status": "ok",
+    "volume_ratio": 0.228
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VOO": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 1.023,
+    "status": "ok",
+    "volume_ratio": 1.918
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VT": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.556,
+    "status": "ok",
+    "volume_ratio": 0.75
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VTI": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.596,
+    "status": "ok",
+    "volume_ratio": 0.386
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VTV": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.345,
+    "status": "ok",
+    "volume_ratio": 1.468
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VUG": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.712,
+    "status": "ok",
+    "volume_ratio": 0.198
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VWO": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.626,
+    "status": "ok",
+    "volume_ratio": 1.258
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VXF": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.304,
+    "status": "ok",
+    "volume_ratio": 0.32
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "VXUS": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-20",
+     "2026-12-18"
+    ],
+    "oi_ratio": 0.404,
+    "status": "ok",
+    "volume_ratio": 0.397
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "XLK": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 3.307,
+    "status": "ok",
+    "volume_ratio": 1.542
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "XLP": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 7.798,
+    "status": "ok",
+    "volume_ratio": 1.066
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "XLU": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 0.417,
+    "status": "ok",
+    "volume_ratio": 3.792
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "XLV": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "as_of": "2026-11-10T17:09+00:00",
+    "expiries": [
+     "2026-11-13",
+     "2026-11-20"
+    ],
+    "oi_ratio": 1.94,
+    "status": "ok",
+    "volume_ratio": 1.208
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  },
+  "XTR": {
+   "analyst": {
+    "reason": "funds have no analyst ratings",
+    "status": "na"
+   },
+   "insider": {
+    "reason": "funds have no corporate insiders",
+    "status": "na"
+   },
+   "putcall": {
+    "reason": "no listed options",
+    "status": "na"
+   },
+   "short": {
+    "reason": "not reported for ETFs",
+    "status": "na"
+   }
+  }
+ },
+ "fetched_at": "2026-11-10T17:09:37.148710+00:00"
+}

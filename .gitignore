@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+# Private: proxy mapping for the weights secret. Never commit.
+scripts/proxies.local.json
+*.local.json
+.env
+*.local.md

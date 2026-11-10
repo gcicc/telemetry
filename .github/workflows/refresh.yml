@@ -1,0 +1,62 @@
+name: TELEMETRY Refresh
+
+# Every 15 minutes across US market hours, every 4 hours otherwise. Cron is UTC year-round;
+# 13-21 UTC covers 09:30-16:00 ET under both EST and EDT. GitHub may start a scheduled run
+# 5-20 minutes late under load - the page shows its own age, so a late run is visible.
+#
+# This workflow only *generates content* and commits it. Pages serves /docs from main as a
+# branch build, not a Pages workflow (03-Tools/project-management/docs/PUBLISHING-PROTOCOL.md).
+on:
+  schedule:
+    - cron: '*/15 13-21 * * 1-5'
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Refetch sentiment regardless of cache age'
+        type: boolean
+        default: false
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      # iscore lives in a private repo (decisions/0001-iscore-private-repo.md). The token is a
+      # fine-grained, read-only, single-repo PAT.
+      - name: Install dependencies
+        env:
+          ISCORE_TOKEN: ${{ secrets.ISCORE_TOKEN }}
+        run: |
+          pip install jinja2 requests yfinance pandas ta scipy numpy
+          pip install "git+https://x-access-token:${ISCORE_TOKEN}@github.com/gcicc/technicals.git"
+
+      - name: Refresh and render
+        env:
+          PORTFOLIO_WEIGHTS: ${{ secrets.PORTFOLIO_WEIGHTS }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python run.py ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit and push
+        run: |
+          git config user.name "TELEMETRY Bot"
+          git config user.email "action@github.com"
+          git add docs/ data/
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "chore: refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash
+          git push

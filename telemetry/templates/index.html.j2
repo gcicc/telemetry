@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TELEMETRY · market console</title>
+<meta name="description" content="Technical state, measured sentiment and rule-based teaching cards for a universe of stocks, ETFs and funds. Refreshed every 15 minutes during US market hours.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0f16'/%3E%3Cpath d='M4 20h6l3-9 4 14 3-8h8' fill='none' stroke='%2353d6ff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>{{ styles }}</style>
+</head>
+<body>
+<a class="skip" href="#board">Skip to signal board</a>
+
+<header class="top">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 20h6l3-9 4 14 3-8h8"/></svg>
+    <div>
+      <h1>TELEMETRY</h1>
+      <p class="tag">market console · technicals · measured sentiment · rule cards</p>
+    </div>
+  </div>
+  <div class="status">
+    <span id="live" class="live" data-state="loading"><i></i><b id="live-label">CONNECTING</b></span>
+    <span class="clock"><span class="k">DATA</span> <span id="gen-age">—</span></span>
+    <span class="clock"><span class="k">SESSION</span> <span id="session">—</span></span>
+    <button id="refresh" class="btn" type="button" title="Fetch the latest published data">↻ Refresh</button>
+    <button id="theme" class="btn icon" type="button" aria-label="Toggle light or dark theme">◐</button>
+  </div>
+</header>
+
+<section class="hud" aria-label="Market strip">
+  <div id="strip" class="strip"></div>
+</section>
+
+<main>
+  <section class="panel regime" aria-labelledby="regime-h">
+    <div class="panel-h"><h2 id="regime-h">Market regime</h2><span class="hint" id="regime-rule"></span></div>
+    <div id="regime" class="regime-body"></div>
+  </section>
+
+  <section class="panel" id="board" aria-labelledby="board-h">
+    <div class="panel-h">
+      <h2 id="board-h">Signal board</h2>
+      <span class="hint">Composite is the iscore 5-dimension score on [−10, +10]. Click a row to open its card.</span>
+    </div>
+    <div class="controls" role="toolbar" aria-label="Board filters">
+      <div class="chips" id="sections"></div>
+      <label class="search"><span class="sr">Search tickers</span><input id="q" type="search" placeholder="Search symbol or name" autocomplete="off"></label>
+      <label class="sort"><span class="k">SORT</span>
+        <select id="sort">
+          <option value="section">Section</option>
+          <option value="composite">Composite ↓</option>
+          <option value="compositeAsc">Composite ↑</option>
+          <option value="chg">Day change ↓</option>
+          <option value="rsi">RSI ↓</option>
+          <option value="y1">1Y vs SPY ↓</option>
+        </select>
+      </label>
+    </div>
+    <div class="table-wrap">
+      <table class="board">
+        <thead><tr>
+          <th scope="col">Ticker</th>
+          <th scope="col" class="num">Price</th>
+          <th scope="col" class="num">Day</th>
+          <th scope="col">30-day</th>
+          <th scope="col">Composite</th>
+          <th scope="col" title="Trend · Momentum · Volatility · Volume · Market">T M V Vo Mk</th>
+          <th scope="col" class="num">RSI</th>
+          <th scope="col" class="num">vs 200d</th>
+          <th scope="col">52-week</th>
+          <th scope="col">Rule</th>
+          <th scope="col" title="Analysts · Insiders · Short interest · Options">Sentiment</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel detail" id="detail" aria-live="polite" aria-labelledby="detail-h">
+    <div class="panel-h"><h2 id="detail-h">Ticker card</h2><span class="hint">Select a row above.</span></div>
+  </section>
+
+  <section class="panel" aria-labelledby="lens-h">
+    <div class="panel-h">
+      <h2 id="lens-h">Diversifier lens</h2>
+      <span class="hint" id="lens-note"></span>
+    </div>
+    <div id="lens" class="lens"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="rs-h">
+    <div class="panel-h">
+      <h2 id="rs-h">Relative strength vs S&amp;P 500</h2>
+      <span class="hint">Price return minus SPY's over each window, in percentage points.</span>
+    </div>
+    <div class="table-wrap"><div id="rs" class="rs"></div></div>
+  </section>
+
+  <section class="panel method" aria-labelledby="method-h">
+    <div class="panel-h"><h2 id="method-h">How to read this</h2></div>
+    <div id="method" class="method-body"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Mechanical rule output for teaching — <strong>not investment advice</strong>. Nothing here knows what anyone holds.</p>
+  <p id="foot-note"></p>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script>{{ app }}</script>
+</body>
+</html>

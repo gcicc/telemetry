@@ -1,0 +1,94 @@
+symbol,name,kind,section,note
+AAPL,Apple,stock,stocks,Consumer hardware and services
+ABBV,AbbVie,stock,stocks,Pharmaceuticals
+AMD,Advanced Micro Devices,stock,stocks,Semiconductors — CPUs and accelerators
+AMZN,Amazon,stock,stocks,E-commerce and cloud
+ASML,ASML (ADR),stock,stocks,Semiconductor equipment
+AVGO,Broadcom,stock,stocks,Semiconductors — networking and custom silicon
+CAT,Caterpillar,stock,stocks,Construction and mining machinery
+DE,Deere,stock,stocks,Agricultural and construction machinery
+GE,GE Aerospace,stock,stocks,Aerospace engines
+GM,General Motors,stock,stocks,Autos
+GOOGL,Alphabet,stock,stocks,"Search, cloud and AI"
+HON,Honeywell,stock,stocks,Industrial conglomerate
+JNJ,Johnson & Johnson,stock,stocks,Pharmaceuticals and devices
+LLY,Eli Lilly,stock,stocks,Pharmaceuticals
+META,Meta Platforms,stock,stocks,Social platforms and AI
+MRK,Merck,stock,stocks,Pharmaceuticals
+MSFT,Microsoft,stock,stocks,Software and cloud
+MU,Micron,stock,stocks,Semiconductors — memory
+NVDA,NVIDIA,stock,stocks,Semiconductors — AI accelerators
+PFE,Pfizer,stock,stocks,Pharmaceuticals
+QCOM,Qualcomm,stock,stocks,Semiconductors — mobile
+RKLB,Rocket Lab,stock,stocks,Launch and spacecraft
+RTX,RTX,stock,stocks,Aerospace and defense
+SPCX,SpaceX,stock,stocks,Launch and satellite broadband
+TSLA,Tesla,stock,stocks,Autos and energy storage
+TSM,Taiwan Semiconductor (ADR),stock,stocks,Semiconductors — foundry
+AVUV,Avantis US Small Cap Value,etf,usfunds,US small cap value
+DIA,SPDR Dow Jones Industrial Average,etf,usfunds,US large cap (Dow 30)
+FXAIX,Fidelity 500 Index,fund,usfunds,S&P 500 mutual fund
+IJH,iShares Core S&P Mid-Cap,etf,usfunds,US mid cap
+IVV,iShares Core S&P 500,etf,usfunds,US large cap
+IWD,iShares Russell 1000 Value,etf,usfunds,US large cap value
+IWF,iShares Russell 1000 Growth,etf,usfunds,US large cap growth
+IWM,iShares Russell 2000,etf,usfunds,US small cap
+QQQ,Invesco QQQ,etf,usfunds,Nasdaq-100
+QQQM,Invesco Nasdaq-100,etf,usfunds,US large cap growth (Nasdaq-100)
+RSP,Invesco S&P 500 Equal Weight,etf,usfunds,"US large cap, equal weight"
+SCHB,Schwab US Broad Market,etf,usfunds,Total US equity
+SCHD,Schwab US Dividend Equity,etf,usfunds,US dividend
+SMH,VanEck Semiconductor,etf,usfunds,Sector — semiconductors
+SOXX,iShares Semiconductor,etf,usfunds,Sector — semiconductors
+SPY,SPDR S&P 500,etf,usfunds,S&P 500
+VB,Vanguard Small-Cap,etf,usfunds,US small cap
+VBR,Vanguard Small-Cap Value,etf,usfunds,US small cap value
+VFIAX,Vanguard 500 Index Admiral,fund,usfunds,S&P 500 mutual fund
+VGT,Vanguard Information Technology,etf,usfunds,Sector — technology
+VIG,Vanguard Dividend Appreciation,etf,usfunds,US dividend growth
+VO,Vanguard Mid-Cap,etf,usfunds,US mid cap
+VOO,Vanguard S&P 500,etf,usfunds,US large cap
+VTI,Vanguard Total Stock Market,etf,usfunds,Total US equity
+VTSAX,Vanguard Total Stock Market Admiral,fund,usfunds,Total US equity mutual fund
+VTV,Vanguard Value,etf,usfunds,US large cap value
+VUG,Vanguard Growth,etf,usfunds,US large cap growth
+VXF,Vanguard Extended Market,etf,usfunds,US equity ex-S&P 500
+XLK,Technology Select Sector,etf,usfunds,Sector — technology
+XTR,Global X S&P 500 Tail Risk,etf,usfunds,US large cap with put protection
+IEFA,iShares Core MSCI EAFE,etf,intl,Non-US developed
+IEMG,iShares Core MSCI Emerging Markets,etf,intl,Non-US emerging
+IYR,iShares US Real Estate,etf,intl,US real estate
+SCHH,Schwab US REIT,etf,intl,US REITs
+VEA,Vanguard FTSE Developed Markets,etf,intl,Non-US developed
+VNQ,Vanguard Real Estate,etf,intl,US REITs
+VT,Vanguard Total World,etf,intl,Global equity
+VTIAX,Vanguard Total International Admiral,fund,intl,Non-US equity mutual fund
+VWO,Vanguard FTSE Emerging Markets,etf,intl,Non-US emerging
+VXUS,Vanguard Total International,etf,intl,Non-US equity
+AGG,iShares Core US Aggregate Bond,etf,bonds,US investment-grade bonds
+AOM,iShares Core Moderate Allocation,etf,bonds,40/60 balanced
+AOR,iShares Core Growth Allocation,etf,bonds,60/40 balanced
+BND,Vanguard Total Bond Market,etf,bonds,US investment-grade bonds
+BNDX,Vanguard Total International Bond,etf,bonds,"Non-US bonds, hedged"
+VBTLX,Vanguard Total Bond Market Admiral,fund,bonds,US bond mutual fund
+VWELX,Vanguard Wellington,fund,bonds,Balanced 65/35 mutual fund
+AVDV,Avantis International Small Cap Value,etf,candidate,Non-US — small value
+BTAL,AGF US Market Neutral Anti-Beta,etf,candidate,Crisis — long low-beta / short high-beta
+CAOS,Alpha Architect Tail Risk,etf,candidate,Crisis — tail hedge
+COPX,Global X Copper Miners,etf,candidate,Real assets — copper
+DBMF,iMGP DBi Managed Futures,etf,candidate,Crisis — managed futures (trend)
+EMXC,iShares MSCI EM ex China,etf,candidate,Non-US — emerging markets ex China
+EWJ,iShares MSCI Japan,etf,candidate,Non-US — Japan
+GLD,SPDR Gold,etf,candidate,Real assets — gold
+IDV,iShares International Select Dividend,etf,candidate,Non-US — dividend
+IEF,iShares 7-10 Year Treasury,etf,candidate,Duration reference — intermediate Treasuries
+KMLM,KFA Mount Lucas Managed Futures,etf,candidate,Crisis — managed futures (trend)
+PDBC,Invesco Optimum Yield Commodity,etf,candidate,Real assets — broad commodities
+SCHP,Schwab US TIPS,etf,candidate,Inflation — TIPS
+SGOV,iShares 0-3 Month Treasury,etf,candidate,Cash-like baseline
+TIP,iShares TIPS Bond,etf,candidate,Inflation — TIPS
+TLT,iShares 20+ Year Treasury,etf,candidate,Duration reference — long Treasuries
+USMV,iShares MSCI USA Min Vol,etf,candidate,Defensive equity — minimum volatility
+XLP,Consumer Staples Select Sector,etf,candidate,Defensive equity — staples
+XLU,Utilities Select Sector,etf,candidate,Defensive equity — utilities
+XLV,Health Care Select Sector,etf,candidate,Defensive equity — health care
