@@ -1,8 +1,10 @@
 ---
 name: telemetry
 type: maintain
+tier: 02-Maintain
 category: finance
 updated: 2026-11-12
+note: moved from 01-Active-Projects 2026-11-12
 ---
 # TELEMETRY — next steps
 
