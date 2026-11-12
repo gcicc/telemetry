@@ -266,6 +266,9 @@ table.board { width: 100%; border-collapse: collapse; min-width: 1040px; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 </style>
+<link rel="stylesheet" href="https://gcicc.github.io/suite/network.css">
+<script src="https://gcicc.github.io/suite/network.js" data-section="telemetry"
+        data-next="every 15 min, US market hours" defer></script>
 </head>
 <body>
 <a class="skip" href="#board">Skip to signal board</a>
@@ -499,7 +502,9 @@ table.board { width: 100%; border-collapse: collapse; min-width: 1040px; }
   function updateClock() {
     const live = $("live"), label = $("live-label");
     const open = sessionOpenNow();
-    $("session").textContent = open ? "OPEN" : "CLOSED";
+    const { wd, h, m } = etParts();
+    const settling = !open && !["Sat", "Sun"].includes(wd) && h * 60 + m >= 960 && h * 60 + m < 980;
+    $("session").textContent = open ? "OPEN" : settling ? "SETTLING" : "CLOSED";
     if (!state.live) { live.dataset.state = state.failed ? "offline" : "loading"; label.textContent = state.failed ? "OFFLINE" : "CONNECTING"; return; }
     const gen = state.live.meta.generated;
     const ageMin = (Date.now() - new Date(gen).getTime()) / 60000;
