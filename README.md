@@ -38,6 +38,6 @@ python -m http.server -d docs # view at http://localhost:8000
 
 | Secret | Use |
 |---|---|
-| `ISCORE_TOKEN` | Read-only token for the private `technicals` repo (ADR 0001) |
+| `ISCORE_DEPLOY_KEY` | Private half of the read-only deploy key on the private `technicals` repo (ADR 0002) |
 | `SEC_CONTACT` | Contact string for SEC EDGAR's required User-Agent |
 | `PORTFOLIO_WEIGHTS` | Proxy-basket weights. Set it with `python scripts/write_weights_secret.py --set` |

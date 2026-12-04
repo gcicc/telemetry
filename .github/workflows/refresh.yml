@@ -36,14 +36,20 @@ jobs:
           python-version: '3.11'
           cache: pip
 
-      # iscore lives in a private repo (decisions/0001-iscore-private-repo.md). The token is a
-      # fine-grained, read-only, single-repo PAT.
+      # iscore lives in a private repo (decisions/0001-iscore-private-repo.md), reached with a
+      # read-only deploy key on gcicc/technicals (decisions/0002-iscore-deploy-key.md).
+      # GitHub's published ed25519 host key is pinned rather than fetched with ssh-keyscan.
       - name: Install dependencies
         env:
-          ISCORE_TOKEN: ${{ secrets.ISCORE_TOKEN }}
+          ISCORE_DEPLOY_KEY: ${{ secrets.ISCORE_DEPLOY_KEY }}
         run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$ISCORE_DEPLOY_KEY" > ~/.ssh/iscore_deploy
+          chmod 600 ~/.ssh/iscore_deploy
+          echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" >> ~/.ssh/known_hosts
+          export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/iscore_deploy -o IdentitiesOnly=yes"
           pip install jinja2 requests yfinance pandas ta scipy numpy
-          pip install "git+https://x-access-token:${ISCORE_TOKEN}@github.com/gcicc/technicals.git"
+          pip install "git+ssh://git@github.com/gcicc/technicals.git"
 
       - name: Refresh and render
         env:

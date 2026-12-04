@@ -81,9 +81,9 @@ scheduled GitHub Action.
 
 ## Constraints
 
-- Public repo. Secrets (`PORTFOLIO_WEIGHTS`, `SEC_CONTACT`, `ISCORE_TOKEN`) never reach `docs/`,
+- Public repo. Secrets (`PORTFOLIO_WEIGHTS`, `SEC_CONTACT`, `ISCORE_DEPLOY_KEY`) never reach `docs/`,
   `data/` or a log line.
-- `iscore` is installed from a **private** repo with a read-only token (ADR 0001).
+- `iscore` is installed from a **private** repo with a read-only deploy key (ADR 0001, 0002).
 - Pages served from `/docs` on `main`, branch build (PUBLISHING-PROTOCOL).
 - Python 3.11, ruff. Dependencies limited to `iscore`'s set plus `jinja2` and `requests`.
 
