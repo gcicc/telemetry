@@ -60,7 +60,9 @@ def fetch_bars(symbols: list[str], period: str = "2y") -> dict[str, pd.DataFrame
                 frame = raw.loc[:, pd.IndexSlice[COLUMNS, symbol]].copy()
             except KeyError:
                 continue
-            frame.columns = frame.columns.droplevel(1)
+            # Newer pandas drops the scalar-selected ticker level itself; older keeps it.
+            if frame.columns.nlevels == 2:
+                frame.columns = frame.columns.droplevel(1)
             frame = _clean(frame)
             if not frame.empty:
                 out[symbol] = frame
