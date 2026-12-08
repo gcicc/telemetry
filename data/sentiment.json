@@ -2,7 +2,7 @@
  "data": {
   "AAPL": {
    "analyst": {
-    "count": 25,
+    "count": 24,
     "down": 1,
     "latest": {
      "action": "up",
@@ -23,14 +23,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.995,
+    "oi_ratio": 1.251,
     "status": "ok",
-    "volume_ratio": 2.26
+    "volume_ratio": 0.982
    },
    "short": {
     "as_of": "2026-11-13",
@@ -63,14 +63,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.04,
+    "oi_ratio": 1.028,
     "status": "ok",
-    "volume_ratio": 1.47
+    "volume_ratio": 0.618
    },
    "short": {
     "as_of": "2026-11-13",
@@ -90,14 +90,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.752,
+    "oi_ratio": 0.757,
     "status": "ok",
-    "volume_ratio": 0.887
+    "volume_ratio": 1.62
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -127,14 +127,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.977,
+    "oi_ratio": 0.866,
     "status": "ok",
-    "volume_ratio": 0.887
+    "volume_ratio": 0.674
    },
    "short": {
     "as_of": "2026-11-13",
@@ -167,14 +167,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.578,
+    "oi_ratio": 0.604,
     "status": "ok",
-    "volume_ratio": 0.522
+    "volume_ratio": 0.383
    },
    "short": {
     "as_of": "2026-11-13",
@@ -212,7 +212,7 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-03-19"
@@ -249,14 +249,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.04,
+    "oi_ratio": 1.008,
     "status": "ok",
-    "volume_ratio": 1.368
+    "volume_ratio": 1.252
    },
    "short": {
     "as_of": "2026-11-13",
@@ -276,12 +276,12 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 1.995,
+    "oi_ratio": 2.0,
     "status": "ok",
     "volume_ratio": 0.609
    },
@@ -313,14 +313,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-11"
+     "2026-12-11",
+     "2026-12-14"
     ],
-    "oi_ratio": 0.648,
+    "oi_ratio": 0.629,
     "status": "ok",
-    "volume_ratio": 2.02
+    "volume_ratio": 0.658
    },
    "short": {
     "as_of": "2026-11-13",
@@ -340,12 +340,12 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.397,
+    "oi_ratio": 0.395,
     "status": "ok",
     "volume_ratio": 0.93
    },
@@ -364,14 +364,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.959,
+    "oi_ratio": 0.967,
     "status": "ok",
-    "volume_ratio": 0.766
+    "volume_ratio": 1.209
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -388,12 +388,12 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.125,
+    "oi_ratio": 0.08,
     "status": "ok",
     "volume_ratio": 0.04
    },
@@ -412,14 +412,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.346,
+    "oi_ratio": 0.29,
     "status": "ok",
-    "volume_ratio": 0.538
+    "volume_ratio": 0.618
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -467,14 +467,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.927,
+    "oi_ratio": 0.943,
     "status": "ok",
-    "volume_ratio": 1.957
+    "volume_ratio": 1.119
    },
    "short": {
     "as_of": "2026-11-13",
@@ -494,14 +494,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.786,
+    "oi_ratio": 0.824,
     "status": "ok",
-    "volume_ratio": 0.858
+    "volume_ratio": 0.404
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -518,14 +518,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.033,
+    "oi_ratio": 0.035,
     "status": "ok",
-    "volume_ratio": 0.103
+    "volume_ratio": 0.149
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -555,14 +555,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.216,
+    "oi_ratio": 1.229,
     "status": "ok",
-    "volume_ratio": 0.929
+    "volume_ratio": 1.035
    },
    "short": {
     "as_of": "2026-11-13",
@@ -582,14 +582,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.021,
+    "oi_ratio": 1.016,
     "status": "ok",
-    "volume_ratio": 1.14
+    "volume_ratio": 0.574
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -606,14 +606,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
     "oi_ratio": 0.531,
     "status": "ok",
-    "volume_ratio": 0.386
+    "volume_ratio": 0.408
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -630,14 +630,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 3.303,
+    "oi_ratio": 3.88,
     "status": "ok",
-    "volume_ratio": 2.588
+    "volume_ratio": 1.154
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -667,14 +667,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.198,
+    "oi_ratio": 0.199,
     "status": "ok",
-    "volume_ratio": 0.63
+    "volume_ratio": 0.04
    },
    "short": {
     "as_of": "2026-11-13",
@@ -694,14 +694,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-08"
+     "2026-12-08",
+     "2026-12-09"
     ],
-    "oi_ratio": 0.369,
+    "oi_ratio": 0.52,
     "status": "ok",
-    "volume_ratio": 0.561
+    "volume_ratio": 0.447
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -731,14 +731,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.087,
+    "oi_ratio": 1.082,
     "status": "ok",
-    "volume_ratio": 0.251
+    "volume_ratio": 0.369
    },
    "short": {
     "as_of": "2026-11-13",
@@ -771,14 +771,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.433,
+    "oi_ratio": 0.545,
     "status": "ok",
-    "volume_ratio": 0.538
+    "volume_ratio": 0.759
    },
    "short": {
     "as_of": "2026-11-13",
@@ -811,14 +811,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.457,
+    "oi_ratio": 0.452,
     "status": "ok",
-    "volume_ratio": 0.892
+    "volume_ratio": 0.573
    },
    "short": {
     "as_of": "2026-11-13",
@@ -838,7 +838,7 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
@@ -862,14 +862,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.183,
+    "oi_ratio": 0.308,
     "status": "ok",
-    "volume_ratio": 0.117
+    "volume_ratio": 3.287
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -886,14 +886,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.306,
+    "oi_ratio": 0.326,
     "status": "ok",
-    "volume_ratio": 0.252
+    "volume_ratio": 0.247
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -910,14 +910,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.422,
+    "oi_ratio": 0.412,
     "status": "ok",
-    "volume_ratio": 0.945
+    "volume_ratio": 0.973
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -934,14 +934,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.074,
+    "oi_ratio": 0.073,
     "status": "ok",
-    "volume_ratio": 0.276
+    "volume_ratio": 0.264
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -958,14 +958,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.395,
+    "oi_ratio": 0.383,
     "status": "ok",
-    "volume_ratio": 0.383
+    "volume_ratio": 0.277
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -982,14 +982,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.34,
+    "oi_ratio": 0.339,
     "status": "ok",
-    "volume_ratio": 1.328
+    "volume_ratio": 0.246
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1006,14 +1006,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.205,
+    "oi_ratio": 0.203,
     "status": "ok",
-    "volume_ratio": 0.219
+    "volume_ratio": 0.265
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1030,14 +1030,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-08"
+     "2026-12-08",
+     "2026-12-09"
     ],
-    "oi_ratio": 1.237,
+    "oi_ratio": 1.286,
     "status": "ok",
-    "volume_ratio": 1.589
+    "volume_ratio": 1.133
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1054,14 +1054,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 3.734,
+    "oi_ratio": 3.719,
     "status": "ok",
-    "volume_ratio": 20.006
+    "volume_ratio": 31.505
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1091,14 +1091,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.176,
+    "oi_ratio": 1.137,
     "status": "ok",
-    "volume_ratio": 0.445
+    "volume_ratio": 1.075
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1118,7 +1118,7 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
@@ -1155,14 +1155,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.42,
+    "oi_ratio": 1.435,
     "status": "ok",
-    "volume_ratio": 1.079
+    "volume_ratio": 1.222
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1195,14 +1195,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.695,
+    "oi_ratio": 0.578,
     "status": "ok",
-    "volume_ratio": 0.69
+    "volume_ratio": 0.408
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1214,7 +1214,7 @@
   },
   "MRK": {
    "analyst": {
-    "count": 14,
+    "count": 13,
     "down": 0,
     "latest": {
      "action": "main",
@@ -1226,7 +1226,7 @@
     "net": 0,
     "status": "ok",
     "target_lowers": 3,
-    "target_raises": 11,
+    "target_raises": 10,
     "up": 0,
     "window_days": 90
    },
@@ -1235,14 +1235,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
     "oi_ratio": 0.552,
     "status": "ok",
-    "volume_ratio": 0.395
+    "volume_ratio": 0.412
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1275,14 +1275,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.972,
+    "oi_ratio": 0.71,
     "status": "ok",
-    "volume_ratio": 1.924
+    "volume_ratio": 0.482
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1315,14 +1315,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.803,
+    "oi_ratio": 1.104,
     "status": "ok",
-    "volume_ratio": 0.78
+    "volume_ratio": 0.607
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1355,14 +1355,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.492,
+    "oi_ratio": 0.595,
     "status": "ok",
-    "volume_ratio": 0.332
+    "volume_ratio": 0.65
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1382,14 +1382,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 1.345,
+    "oi_ratio": 1.353,
     "status": "ok",
-    "volume_ratio": 12.068
+    "volume_ratio": 14.041
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1419,14 +1419,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.722,
+    "oi_ratio": 0.717,
     "status": "ok",
-    "volume_ratio": 0.53
+    "volume_ratio": 0.212
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1438,7 +1438,7 @@
   },
   "QCOM": {
    "analyst": {
-    "count": 14,
+    "count": 12,
     "down": 1,
     "latest": {
      "action": "down",
@@ -1450,7 +1450,7 @@
     "net": -1,
     "status": "ok",
     "target_lowers": 8,
-    "target_raises": 4,
+    "target_raises": 3,
     "up": 0,
     "window_days": 90
    },
@@ -1459,14 +1459,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.691,
+    "oi_ratio": 0.679,
     "status": "ok",
-    "volume_ratio": 1.185
+    "volume_ratio": 1.787
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1486,14 +1486,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-08"
+     "2026-12-08",
+     "2026-12-09"
     ],
-    "oi_ratio": 1.828,
+    "oi_ratio": 1.429,
     "status": "ok",
-    "volume_ratio": 1.923
+    "volume_ratio": 1.018
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1510,14 +1510,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 1.374,
+    "oi_ratio": 1.325,
     "status": "ok",
-    "volume_ratio": 1.589
+    "volume_ratio": 0.695
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1547,14 +1547,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.824,
+    "oi_ratio": 0.808,
     "status": "ok",
-    "volume_ratio": 0.841
+    "volume_ratio": 0.685
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1574,14 +1574,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.893,
+    "oi_ratio": 2.031,
     "status": "ok",
-    "volume_ratio": 0.853
+    "volume_ratio": 2.345
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1611,14 +1611,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.911,
+    "oi_ratio": 0.912,
     "status": "ok",
-    "volume_ratio": 0.186
+    "volume_ratio": 0.477
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1638,14 +1638,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.148,
+    "oi_ratio": 0.147,
     "status": "ok",
-    "volume_ratio": 0.088
+    "volume_ratio": 0.169
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1662,14 +1662,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.945,
+    "oi_ratio": 0.999,
     "status": "ok",
-    "volume_ratio": 0.23
+    "volume_ratio": 0.536
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1686,14 +1686,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 1.462,
+    "oi_ratio": 1.407,
     "status": "ok",
-    "volume_ratio": 1.72
+    "volume_ratio": 1.731
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1710,7 +1710,7 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
@@ -1734,14 +1734,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 2.144,
+    "oi_ratio": 2.139,
     "status": "ok",
-    "volume_ratio": 1.538
+    "volume_ratio": 1.487
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1758,14 +1758,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 5.568,
+    "oi_ratio": 4.67,
     "status": "ok",
-    "volume_ratio": 6.859
+    "volume_ratio": 4.443
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1782,14 +1782,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.777,
+    "oi_ratio": 0.772,
     "status": "ok",
-    "volume_ratio": 1.874
+    "volume_ratio": 1.582
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1819,14 +1819,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.851,
+    "oi_ratio": 0.717,
     "status": "ok",
-    "volume_ratio": 0.707
+    "volume_ratio": 0.549
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1846,14 +1846,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-08"
+     "2026-12-08",
+     "2026-12-09"
     ],
-    "oi_ratio": 1.166,
+    "oi_ratio": 1.53,
     "status": "ok",
-    "volume_ratio": 1.192
+    "volume_ratio": 1.219
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1870,14 +1870,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.653,
+    "oi_ratio": 0.657,
     "status": "ok",
-    "volume_ratio": 0.947
+    "volume_ratio": 1.072
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1894,14 +1894,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 1.232,
+    "oi_ratio": 0.684,
     "status": "ok",
-    "volume_ratio": 1.894
+    "volume_ratio": 1.387
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -1931,14 +1931,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
-     "2026-12-07",
-     "2026-12-09"
+     "2026-12-09",
+     "2026-12-11"
     ],
-    "oi_ratio": 0.917,
+    "oi_ratio": 1.641,
     "status": "ok",
-    "volume_ratio": 1.606
+    "volume_ratio": 0.837
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1971,14 +1971,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:54+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.156,
+    "oi_ratio": 1.135,
     "status": "ok",
-    "volume_ratio": 1.401
+    "volume_ratio": 0.758
    },
    "short": {
     "as_of": "2026-11-13",
@@ -1998,14 +1998,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 2.596,
+    "oi_ratio": 2.543,
     "status": "ok",
-    "volume_ratio": 1.635
+    "volume_ratio": 1.551
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2022,14 +2022,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.542,
+    "oi_ratio": 0.538,
     "status": "ok",
-    "volume_ratio": 0.758
+    "volume_ratio": 0.742
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2046,14 +2046,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.134,
+    "oi_ratio": 0.133,
     "status": "ok",
-    "volume_ratio": 0.329
+    "volume_ratio": 0.28
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2070,14 +2070,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.369,
+    "oi_ratio": 0.37,
     "status": "ok",
-    "volume_ratio": 0.697
+    "volume_ratio": 0.95
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2094,14 +2094,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.719,
+    "oi_ratio": 0.71,
     "status": "ok",
-    "volume_ratio": 0.381
+    "volume_ratio": 0.534
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2118,14 +2118,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 1.062,
+    "oi_ratio": 0.751,
     "status": "ok",
-    "volume_ratio": 1.696
+    "volume_ratio": 1.679
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2142,14 +2142,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 1.516,
+    "oi_ratio": 1.524,
     "status": "ok",
-    "volume_ratio": 0.845
+    "volume_ratio": 0.457
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2166,14 +2166,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.362,
+    "oi_ratio": 0.363,
     "status": "ok",
-    "volume_ratio": 0.244
+    "volume_ratio": 0.427
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2190,14 +2190,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 0.251,
+    "oi_ratio": 0.242,
     "status": "ok",
-    "volume_ratio": 0.803
+    "volume_ratio": 1.206
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2214,14 +2214,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.587,
+    "oi_ratio": 0.597,
     "status": "ok",
-    "volume_ratio": 2.283
+    "volume_ratio": 2.308
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2238,14 +2238,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.626,
+    "oi_ratio": 0.63,
     "status": "ok",
-    "volume_ratio": 0.63
+    "volume_ratio": 0.904
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2262,14 +2262,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 1.002,
+    "oi_ratio": 0.971,
     "status": "ok",
-    "volume_ratio": 2.293
+    "volume_ratio": 1.974
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2286,14 +2286,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.845,
+    "oi_ratio": 0.853,
     "status": "ok",
-    "volume_ratio": 0.276
+    "volume_ratio": 0.286
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2310,14 +2310,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.895,
+    "oi_ratio": 0.896,
     "status": "ok",
-    "volume_ratio": 1.296
+    "volume_ratio": 1.473
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2334,14 +2334,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.293,
+    "oi_ratio": 0.333,
     "status": "ok",
-    "volume_ratio": 0.233
+    "volume_ratio": 0.222
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2358,14 +2358,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-18",
      "2027-01-15"
     ],
-    "oi_ratio": 0.383,
+    "oi_ratio": 0.384,
     "status": "ok",
-    "volume_ratio": 0.276
+    "volume_ratio": 0.918
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2382,14 +2382,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.728,
+    "oi_ratio": 1.733,
     "status": "ok",
-    "volume_ratio": 3.841
+    "volume_ratio": 0.817
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2406,14 +2406,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 6.057,
+    "oi_ratio": 5.928,
     "status": "ok",
-    "volume_ratio": 3.475
+    "volume_ratio": 6.044
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2430,14 +2430,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.474,
+    "oi_ratio": 1.471,
     "status": "ok",
-    "volume_ratio": 0.62
+    "volume_ratio": 2.99
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2454,14 +2454,14 @@
     "status": "na"
    },
    "putcall": {
-    "as_of": "2026-12-07T14:28+00:00",
+    "as_of": "2026-12-08T19:55+00:00",
     "expiries": [
      "2026-12-11",
      "2026-12-18"
     ],
-    "oi_ratio": 1.856,
+    "oi_ratio": 1.839,
     "status": "ok",
-    "volume_ratio": 0.439
+    "volume_ratio": 0.758
    },
    "short": {
     "reason": "not reported for ETFs",
@@ -2487,5 +2487,5 @@
    }
   }
  },
- "fetched_at": "2026-12-07T14:28:49.886767+00:00"
+ "fetched_at": "2026-12-08T19:55:22.026211+00:00"
 }
